@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_706b8d5b78a40478c718fa949b5dbad6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_706b8d5b78a40478c718fa949b5dbad6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_706b8d5b78a40478c718fa949b5dbad6 = L.map(
+                "map_706b8d5b78a40478c718fa949b5dbad6",
+                {
+                    center: [22.9734, 78.6569],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_644b769024161dc5c46f4271c328c7e4 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_644b769024161dc5c46f4271c328c7e4.addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+            var circle_3c741edbe517d91dcb88f1a58e0568d2 = L.circle(
+                [28.6328027, 77.2197713],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 54000, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_8e7708560220a5447d71085add70c65d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c4dec6af36f22c6fa632c64084c6d651 = $(`<div id="html_c4dec6af36f22c6fa632c64084c6d651" style="width: 100.0%; height: 100.0%;">Delhi: 5400 crimes</div>`)[0];
+                popup_8e7708560220a5447d71085add70c65d.setContent(html_c4dec6af36f22c6fa632c64084c6d651);
+            
+        
+
+        circle_3c741edbe517d91dcb88f1a58e0568d2.bindPopup(popup_8e7708560220a5447d71085add70c65d)
+        ;
+
+        
+    
+    
+            var circle_6766bd0ed4f6696a3fd7ce0c6e9138c8 = L.circle(
+                [19.054999, 72.8692035],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 44150, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_800748fbffc0fb0bdd03058ecf8f4a1e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_569b22cac58a2a0054c8ad3bef04057d = $(`<div id="html_569b22cac58a2a0054c8ad3bef04057d" style="width: 100.0%; height: 100.0%;">Mumbai: 4415 crimes</div>`)[0];
+                popup_800748fbffc0fb0bdd03058ecf8f4a1e.setContent(html_569b22cac58a2a0054c8ad3bef04057d);
+            
+        
+
+        circle_6766bd0ed4f6696a3fd7ce0c6e9138c8.bindPopup(popup_800748fbffc0fb0bdd03058ecf8f4a1e)
+        ;
+
+        
+    
+    
+            var circle_c2f64b28ac653a62b12c7ccc55a4b813 = L.circle(
+                [12.9767936, 77.590082],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 35880, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_e21684795fbaed5a51bc57cfec6afb9f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d9204d724bbdef6b128e229777aec35 = $(`<div id="html_4d9204d724bbdef6b128e229777aec35" style="width: 100.0%; height: 100.0%;">Bangalore: 3588 crimes</div>`)[0];
+                popup_e21684795fbaed5a51bc57cfec6afb9f.setContent(html_4d9204d724bbdef6b128e229777aec35);
+            
+        
+
+        circle_c2f64b28ac653a62b12c7ccc55a4b813.bindPopup(popup_e21684795fbaed5a51bc57cfec6afb9f)
+        ;
+
+        
+    
+    
+            var circle_a561ab8a9635385e1cae4c33ac35d597 = L.circle(
+                [22.5726459, 88.3638953],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25180, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_9a113a26791b482782faeb26a1615604 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da913e8cca37ad96697d9107fce1dfee = $(`<div id="html_da913e8cca37ad96697d9107fce1dfee" style="width: 100.0%; height: 100.0%;">Kolkata: 2518 crimes</div>`)[0];
+                popup_9a113a26791b482782faeb26a1615604.setContent(html_da913e8cca37ad96697d9107fce1dfee);
+            
+        
+
+        circle_a561ab8a9635385e1cae4c33ac35d597.bindPopup(popup_9a113a26791b482782faeb26a1615604)
+        ;
+
+        
+    
+    
+            var circle_41c18aa3109b42ade54b086e31878dda = L.circle(
+                [13.0836939, 80.270186],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 24930, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_c8790ce4e8750c715cf617babf05f7ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_901b0f789ee28d0033aa7e430abe4531 = $(`<div id="html_901b0f789ee28d0033aa7e430abe4531" style="width: 100.0%; height: 100.0%;">Chennai: 2493 crimes</div>`)[0];
+                popup_c8790ce4e8750c715cf617babf05f7ae.setContent(html_901b0f789ee28d0033aa7e430abe4531);
+            
+        
+
+        circle_41c18aa3109b42ade54b086e31878dda.bindPopup(popup_c8790ce4e8750c715cf617babf05f7ae)
+        ;
+
+        
+    
+    
+            var circle_bb8272eaba84394d394d7075a5e1f70d = L.circle(
+                [18.5213738, 73.8545071],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 22120, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_edf3162a112b861799540177fd9a7258 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da4d7e2259b602497494bae364e77f89 = $(`<div id="html_da4d7e2259b602497494bae364e77f89" style="width: 100.0%; height: 100.0%;">Pune: 2212 crimes</div>`)[0];
+                popup_edf3162a112b861799540177fd9a7258.setContent(html_da4d7e2259b602497494bae364e77f89);
+            
+        
+
+        circle_bb8272eaba84394d394d7075a5e1f70d.bindPopup(popup_edf3162a112b861799540177fd9a7258)
+        ;
+
+        
+    
+    
+            var circle_ef66aa2a4a729a59f9c0765d99e4f978 = L.circle(
+                [23.0215374, 72.5800568],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18170, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_9fa9dd3e92549841105e7e0c88de10f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11167363ffd628b2207d574d8f6a03d2 = $(`<div id="html_11167363ffd628b2207d574d8f6a03d2" style="width: 100.0%; height: 100.0%;">Ahmedabad: 1817 crimes</div>`)[0];
+                popup_9fa9dd3e92549841105e7e0c88de10f8.setContent(html_11167363ffd628b2207d574d8f6a03d2);
+            
+        
+
+        circle_ef66aa2a4a729a59f9c0765d99e4f978.bindPopup(popup_9fa9dd3e92549841105e7e0c88de10f8)
+        ;
+
+        
+    
+    
+            var circle_564157a2d48c9cc6bde46ec2ee3a73d1 = L.circle(
+                [26.8381, 80.9346001],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14560, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_25a0a4d1298127cd41e6dfef4dd24cc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ef94caba4387cc68322f195e21d7c67 = $(`<div id="html_5ef94caba4387cc68322f195e21d7c67" style="width: 100.0%; height: 100.0%;">Lucknow: 1456 crimes</div>`)[0];
+                popup_25a0a4d1298127cd41e6dfef4dd24cc4.setContent(html_5ef94caba4387cc68322f195e21d7c67);
+            
+        
+
+        circle_564157a2d48c9cc6bde46ec2ee3a73d1.bindPopup(popup_25a0a4d1298127cd41e6dfef4dd24cc4)
+        ;
+
+        
+    
+    
+            var circle_084933e0a6f9196c7152932b6095f8d2 = L.circle(
+                [26.4609135, 80.3217588],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11120, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_5c654b5fee37b0d6a693575786608ba8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f833295a64415bb3ecdaa49eea2f5907 = $(`<div id="html_f833295a64415bb3ecdaa49eea2f5907" style="width: 100.0%; height: 100.0%;">Kanpur: 1112 crimes</div>`)[0];
+                popup_5c654b5fee37b0d6a693575786608ba8.setContent(html_f833295a64415bb3ecdaa49eea2f5907);
+            
+        
+
+        circle_084933e0a6f9196c7152932b6095f8d2.bindPopup(popup_5c654b5fee37b0d6a693575786608ba8)
+        ;
+
+        
+    
+    
+            var circle_dc9385749c9dd48904378e24574190ca = L.circle(
+                [21.2094892, 72.8317058],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11110, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_cbf80eed321ea8cbf34f7bf3ddfee129 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e041f3232dcf28d719da35dba34409da = $(`<div id="html_e041f3232dcf28d719da35dba34409da" style="width: 100.0%; height: 100.0%;">Surat: 1111 crimes</div>`)[0];
+                popup_cbf80eed321ea8cbf34f7bf3ddfee129.setContent(html_e041f3232dcf28d719da35dba34409da);
+            
+        
+
+        circle_dc9385749c9dd48904378e24574190ca.bindPopup(popup_cbf80eed321ea8cbf34f7bf3ddfee129)
+        ;
+
+        
+    
+    
+            var circle_43185f4763ef255e8abc31d65b70300c = L.circle(
+                [21.1498134, 79.0820556],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10530, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_6a00aac6269d69d1c01a5212973e3c78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_528175ebd854c7876a01cabd9883cbff = $(`<div id="html_528175ebd854c7876a01cabd9883cbff" style="width: 100.0%; height: 100.0%;">Nagpur: 1053 crimes</div>`)[0];
+                popup_6a00aac6269d69d1c01a5212973e3c78.setContent(html_528175ebd854c7876a01cabd9883cbff);
+            
+        
+
+        circle_43185f4763ef255e8abc31d65b70300c.bindPopup(popup_6a00aac6269d69d1c01a5212973e3c78)
+        ;
+
+        
+    
+    
+            var circle_fb54ed4386218e2f448fd98753308a27 = L.circle(
+                [30.9090157, 75.851601],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7610, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_c5a958292aa6060fe829454523716cb5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b6df8624535641f008b8ef0192451f2 = $(`<div id="html_7b6df8624535641f008b8ef0192451f2" style="width: 100.0%; height: 100.0%;">Ludhiana: 761 crimes</div>`)[0];
+                popup_c5a958292aa6060fe829454523716cb5.setContent(html_7b6df8624535641f008b8ef0192451f2);
+            
+        
+
+        circle_fb54ed4386218e2f448fd98753308a27.bindPopup(popup_c5a958292aa6060fe829454523716cb5)
+        ;
+
+        
+    
+    
+            var circle_adc737f3c9bd393350f8cd44b6c3f09d = L.circle(
+                [17.6935526, 83.2921297],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7280, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_6d90f2ed16a3df39c5ce1015e7bab1a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc339a2f9759f580ff630fcba4f4657f = $(`<div id="html_cc339a2f9759f580ff630fcba4f4657f" style="width: 100.0%; height: 100.0%;">Visakhapatnam: 728 crimes</div>`)[0];
+                popup_6d90f2ed16a3df39c5ce1015e7bab1a8.setContent(html_cc339a2f9759f580ff630fcba4f4657f);
+            
+        
+
+        circle_adc737f3c9bd393350f8cd44b6c3f09d.bindPopup(popup_6d90f2ed16a3df39c5ce1015e7bab1a8)
+        ;
+
+        
+    
+    
+            var circle_bbb63ab2217e8bf39489415b3a3c6053 = L.circle(
+                [19.1943294, 72.9701779],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7060, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_8db4422de0f7562351b176180ddf8c57 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_628896284257047efc2d98ad1c309d38 = $(`<div id="html_628896284257047efc2d98ad1c309d38" style="width: 100.0%; height: 100.0%;">Thane: 706 crimes</div>`)[0];
+                popup_8db4422de0f7562351b176180ddf8c57.setContent(html_628896284257047efc2d98ad1c309d38);
+            
+        
+
+        circle_bbb63ab2217e8bf39489415b3a3c6053.bindPopup(popup_8db4422de0f7562351b176180ddf8c57)
+        ;
+
+        
+    
+    
+            var circle_69aa1746a8b6fb724e0cc254807b3687 = L.circle(
+                [28.7749966, 77.4586967],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7040, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_e10a64ac3b694ea057bc1273653820c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_069cf353aa705a94ab966cab5f3a1ac0 = $(`<div id="html_069cf353aa705a94ab966cab5f3a1ac0" style="width: 100.0%; height: 100.0%;">Ghaziabad: 704 crimes</div>`)[0];
+                popup_e10a64ac3b694ea057bc1273653820c1.setContent(html_069cf353aa705a94ab966cab5f3a1ac0);
+            
+        
+
+        circle_69aa1746a8b6fb724e0cc254807b3687.bindPopup(popup_e10a64ac3b694ea057bc1273653820c1)
+        ;
+
+        
+    
+    
+            var circle_36ce272ca8f2562a8d750db38170f47b = L.circle(
+                [22.7203616, 75.8681996],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6990, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_d5e4eba9e3755211b68bba32e1b8993f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_77ee2fa7a15b0ac98d80ad5045543b62 = $(`<div id="html_77ee2fa7a15b0ac98d80ad5045543b62" style="width: 100.0%; height: 100.0%;">Indore: 699 crimes</div>`)[0];
+                popup_d5e4eba9e3755211b68bba32e1b8993f.setContent(html_77ee2fa7a15b0ac98d80ad5045543b62);
+            
+        
+
+        circle_36ce272ca8f2562a8d750db38170f47b.bindPopup(popup_d5e4eba9e3755211b68bba32e1b8993f)
+        ;
+
+        
+    
+    
+            var circle_2eb5b2b48f708f38e5d4ce3b4bc2b11c = L.circle(
+                [25.6093239, 85.1235252],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6950, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_2a47ea3b037d519cb0e7ae810932975f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee37fa483c6b4e39a71ebaef2a485e46 = $(`<div id="html_ee37fa483c6b4e39a71ebaef2a485e46" style="width: 100.0%; height: 100.0%;">Patna: 695 crimes</div>`)[0];
+                popup_2a47ea3b037d519cb0e7ae810932975f.setContent(html_ee37fa483c6b4e39a71ebaef2a485e46);
+            
+        
+
+        circle_2eb5b2b48f708f38e5d4ce3b4bc2b11c.bindPopup(popup_2a47ea3b037d519cb0e7ae810932975f)
+        ;
+
+        
+    
+    
+            var circle_c58ee053da07a8a94f313c6639a2d586 = L.circle(
+                [23.2584857, 77.401989],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6900, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_0203e12bedcbb5cc5ded6162a421fd57 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7671ab4a006bad0853145de2b6d97fe = $(`<div id="html_e7671ab4a006bad0853145de2b6d97fe" style="width: 100.0%; height: 100.0%;">Bhopal: 690 crimes</div>`)[0];
+                popup_0203e12bedcbb5cc5ded6162a421fd57.setContent(html_e7671ab4a006bad0853145de2b6d97fe);
+            
+        
+
+        circle_c58ee053da07a8a94f313c6639a2d586.bindPopup(popup_0203e12bedcbb5cc5ded6162a421fd57)
+        ;
+
+        
+    
+    
+            var circle_c6f5aee8718f767aad452ab0fe31ecc8 = L.circle(
+                [29.0018557, 77.7679671],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3950, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_5d4ba1e50a5cd5e325aa14f0132e480d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7cf7c3241b851f563cc68d00dd630fc7 = $(`<div id="html_7cf7c3241b851f563cc68d00dd630fc7" style="width: 100.0%; height: 100.0%;">Meerut: 395 crimes</div>`)[0];
+                popup_5d4ba1e50a5cd5e325aa14f0132e480d.setContent(html_7cf7c3241b851f563cc68d00dd630fc7);
+            
+        
+
+        circle_c6f5aee8718f767aad452ab0fe31ecc8.bindPopup(popup_5d4ba1e50a5cd5e325aa14f0132e480d)
+        ;
+
+        
+    
+    
+            var circle_3db8f7d25bc9c8b922e90d0b758ad12d = L.circle(
+                [34.0747444, 74.8204443],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3710, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_23b53b4a78cc6a53fe17af88eb6bc5cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5dcb1cf2d2968b04b5763946bf23bb24 = $(`<div id="html_5dcb1cf2d2968b04b5763946bf23bb24" style="width: 100.0%; height: 100.0%;">Srinagar: 371 crimes</div>`)[0];
+                popup_23b53b4a78cc6a53fe17af88eb6bc5cd.setContent(html_5dcb1cf2d2968b04b5763946bf23bb24);
+            
+        
+
+        circle_3db8f7d25bc9c8b922e90d0b758ad12d.bindPopup(popup_23b53b4a78cc6a53fe17af88eb6bc5cd)
+        ;
+
+        
+    
+    
+            var circle_742ffee109b37797e5213596d4a0a128 = L.circle(
+                [20.0112475, 73.7902364],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3660, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_8b9eb65455a9c25d7e03bd30ce4e6d27 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_482ecc69818a5fc4deea5824fea02b39 = $(`<div id="html_482ecc69818a5fc4deea5824fea02b39" style="width: 100.0%; height: 100.0%;">Nashik: 366 crimes</div>`)[0];
+                popup_8b9eb65455a9c25d7e03bd30ce4e6d27.setContent(html_482ecc69818a5fc4deea5824fea02b39);
+            
+        
+
+        circle_742ffee109b37797e5213596d4a0a128.bindPopup(popup_8b9eb65455a9c25d7e03bd30ce4e6d27)
+        ;
+
+        
+    
+    
+            var circle_686cdabd0bd64e6269281ae4a0eddb7e = L.circle(
+                [19.3428238, 72.805441],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3620, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_3827b90a1f4464dc6631b7cc3c535445 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8991d2eefc4598815f9824801bd44b54 = $(`<div id="html_8991d2eefc4598815f9824801bd44b54" style="width: 100.0%; height: 100.0%;">Vasai: 362 crimes</div>`)[0];
+                popup_3827b90a1f4464dc6631b7cc3c535445.setContent(html_8991d2eefc4598815f9824801bd44b54);
+            
+        
+
+        circle_686cdabd0bd64e6269281ae4a0eddb7e.bindPopup(popup_3827b90a1f4464dc6631b7cc3c535445)
+        ;
+
+        
+    
+    
+            var circle_d6c03d2ecec8bf4ab921e0d556172853 = L.circle(
+                [19.2396742, 73.1366482],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3550, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_92f6d6dff3a6c32265a1551c6d54f192 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bdb7d9cd98abc560ad4fe2ecf30b5a71 = $(`<div id="html_bdb7d9cd98abc560ad4fe2ecf30b5a71" style="width: 100.0%; height: 100.0%;">Kalyan: 355 crimes</div>`)[0];
+                popup_92f6d6dff3a6c32265a1551c6d54f192.setContent(html_bdb7d9cd98abc560ad4fe2ecf30b5a71);
+            
+        
+
+        circle_d6c03d2ecec8bf4ab921e0d556172853.bindPopup(popup_92f6d6dff3a6c32265a1551c6d54f192)
+        ;
+
+        
+    
+    
+            var circle_3190ee361e0608e12c68691d7af3dab4 = L.circle(
+                [28.4031478, 77.3105561],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3540, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_5616fb131099c9cbc683ae34abdbd9a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54021e6fe564ba9c64eb7423c1537e04 = $(`<div id="html_54021e6fe564ba9c64eb7423c1537e04" style="width: 100.0%; height: 100.0%;">Faridabad: 354 crimes</div>`)[0];
+                popup_5616fb131099c9cbc683ae34abdbd9a7.setContent(html_54021e6fe564ba9c64eb7423c1537e04);
+            
+        
+
+        circle_3190ee361e0608e12c68691d7af3dab4.bindPopup(popup_5616fb131099c9cbc683ae34abdbd9a7)
+        ;
+
+        
+    
+    
+            var circle_6f995f9a12b68aa96624f734c2b9ff45 = L.circle(
+                [22.3053263, 70.8028377],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3200, "stroke": true, "weight": 3}
+            ).addTo(map_706b8d5b78a40478c718fa949b5dbad6);
+        
+    
+        var popup_785d0c6f6009ed304fcbd3d2b0e987ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_20b0fe122019ab5ebd55667ebe2616a6 = $(`<div id="html_20b0fe122019ab5ebd55667ebe2616a6" style="width: 100.0%; height: 100.0%;">Rajkot: 320 crimes</div>`)[0];
+                popup_785d0c6f6009ed304fcbd3d2b0e987ad.setContent(html_20b0fe122019ab5ebd55667ebe2616a6);
+            
+        
+
+        circle_6f995f9a12b68aa96624f734c2b9ff45.bindPopup(popup_785d0c6f6009ed304fcbd3d2b0e987ad)
+        ;
+
+        
+    
+</script>
+</html>
